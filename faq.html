@@ -49,7 +49,7 @@
 </head>
 <body>
   <h1>Downtime - Questions &amp; Answers</h1>
-  <p class="date">Last updated: November 2026</p>
+  <p class="date">Last updated: December 2026</p>
 
   <h2 class="toc-title">Contents</h2>
   <ul class="toc">
@@ -62,6 +62,7 @@
     <li><a href="#screen">Something looks wrong on the screen. What can I do?</a></li>
     <li><a href="#ads">Does Downtime show ads?</a></li>
     <li><a href="#daily">Does the daily puzzle need the internet?</a></li>
+    <li><a href="#leaderboards">What do Ranks share, and with whom?</a></li>
     <li><a href="#saving">Will I lose my game if I close the app?</a></li>
     <li><a href="#gamepad">Can I play with a gamepad?</a></li>
     <li><a href="#new-phone">Can I move my progress to a new phone?</a></li>
@@ -87,6 +88,8 @@
     automatically. It can only see whether you're online, never what you do online.</li>
   </ul>
   <p>None of these lets Downtime send anything anywhere. Downtime has no internet permission.</p>
+  <p>If you turn on Ranks, Downtime shares your results with the Play Games service on your phone.
+  Play Games then manages your results in your profile and shows them on the leaderboards.</p>
 
   <h2 id="reminder">Can Downtime remind me about the daily puzzles?</h2>
   <p>Yes, if you want it to. The reminder is off by default. Turn it on in Settings, choose a time,
@@ -94,11 +97,17 @@
   completed the daily tasks yet.</p>
 
   <h2 id="data">What data do you collect about me? Is it safe?</h2>
-  <p>We collect nothing and know nothing about you. There is no account, no email and no sign-up.
-  Your progress, settings and daily results stay on your phone (however, remember that Google backs
-  this data up to your Google cloud). Uninstalling Downtime deletes it from your phone.</p>
-  <p>Any online feature we add in the future, such as a leaderboard, will always be optional and off
-  by default. Downtime will never share anything you haven't clearly allowed.</p>
+  <p>We don't collect anything ourselves and know nothing about you. There is no account, no email and
+  no sign-up.</p>
+  <ul>
+    <li><strong>Your phone and backup.</strong> Your progress, settings and daily results stay on your
+    phone (however, remember that Google backs this data up to your Google cloud). Uninstalling
+    Downtime deletes it from your phone.</li>
+    <li><strong>Ranks.</strong> If you turn on Ranks, Downtime shares your results with the Play Games
+    service on your phone (see <a href="#leaderboards">What do Ranks share, and with whom?</a>).</li>
+    <li><strong>Crash reports.</strong> If the app closes unexpectedly, it offers to send a crash
+    report. The report opens in your email app, and it's your decision whether to send it.</li>
+  </ul>
 
   <h2 id="battery">How much of my battery does Downtime use?</h2>
   <p>Downtime is made for playing on the move: on a flight or a long commute, often far from a
@@ -126,8 +135,25 @@
   going online. New dailies start at midnight GMT, the same time and the same puzzle for
   all users.</p>
   <p>You can share your result through Android's standard share menu; sending it might need an
-  internet connection, depending on the app you share to. We also plan to add a leaderboard in a
-  later release. It will be off by default, and you'll need to turn it on yourself.</p>
+  internet connection, depending on the app you share to. From version 1.5.0 there are also Ranks
+  (leaderboards). They are off by default, and you need to turn them on yourself
+  (<a href="#leaderboards">see below</a>). Ranks use the standard Google Play Games service: if you
+  play offline, it sends your new best results and daily results once you are back online.</p>
+
+  <h2 id="leaderboards">What do Ranks share, and with whom?</h2>
+  <p>Nothing while Ranks are switched off in Settings (they are off by default).</p>
+  <p>Downtime has no servers of its own and no internet permission: it sends nothing out itself, only
+  through the Play Games service. Ranks use Google Play Games, the standard Google Play service
+  already on your phone. When you join, Play Games receives your daily puzzle results (only your
+  first, "ranked" attempt each day), your best results in
+  each game and your medal count, under your Play Games gamer name. Nothing else is sent: not your
+  games in progress, your settings or anything else from your phone.</p>
+  <p>Other players see your gamer name, your Play Games picture and your results, but only if your
+  Play Games activity is set to be visible to others; Play Games lets you change that. Your Play
+  Games friends can compare results with you in the Friends view.</p>
+  <p>If you leave, nothing more is sent. Results already sent stay with Google Play Games; you can
+  remove them in the Play Games settings. Google's privacy policy covers Play Games; ours explains the
+  rest (<a href="/privacy-policy.html">privacy policy</a>).</p>
 
   <h2 id="saving">Will I lose my game if I close the app?</h2>
   <p>No. Every game saves as you play. You can close the app mid-level, restart your phone, get
